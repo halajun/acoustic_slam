@@ -8,13 +8,16 @@ This code is released under a [GPLv3 license](https://github.com/halajun/acousti
 
 If you use this code in an academic work, please cite the following paper ([link](https://arxiv.org/abs/2312.13802)):
 
-    @misc{zhang2023arxiv,
-        title={A Dense Subframe-based SLAM Framework with Side-scan Sonar}, 
-        author={Jun Zhang and Yiping Xie and Li Ling and John Folkesson},
-        year={2023},
-        eprint={2312.13802},
-        archivePrefix={arXiv},
-        primaryClass={cs.RO}
+
+    @article{zhang2025dense,
+      title={A Dense Subframe-Based SLAM Framework With Side-Scan Sonar},
+      author={Zhang, Jun and Xie, Yiping and Ling, Li and Folkesson, John},
+      journal={IEEE Journal of Oceanic Engineering},
+      volume={50},
+      number={2},
+      pages={1087--1102},
+      year={2025},
+      publisher={IEEE}
     }
 
 # 2. Prerequisites
